@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Case A (2 kg multirotor)} & \multicolumn{3}{c}{Case B (5 kg fixed-wing)} & \multicolumn{3}{c}{Case C (10 kg VTOL)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Option & $t$ (min) & P10--P90 & $C_i$ (rank) & $t$ (min) & P10--P90 & $C_i$ (rank) & $t$ (min) & P10--P90 & $C_i$ (rank)\\
+\midrule
+LiPo (battery only) & 23.0 & 19--27 & 0.47 (5) & 106.9 & 89--126 & 0.41 (6) & 91.0 & 74--109 & 0.40 (6)\\
+High-Ni Li-ion & 36.3 & 30--43 & 0.50 (4) & 168.4 & 140--198 & 0.40 (8) & 148.5 & 122--177 & 0.39 (7)\\
+Si-anode Li-ion & 41.6 & 35--49 & \textbf{0.57 (1)} & 192.7 & 161--227 & 0.45 (4) & 171.2 & 141--203 & 0.44 (4)\\
+LFP & 20.1 & 17--24 & 0.46 (6) & 93.1 & 78--110 & 0.41 (7) & 78.1 & 63--94 & 0.39 (8)\\
+Na-ion & 16.8 & 14--20 & 0.40 (7) & 77.7 & 65--91 & 0.36 (9) & 63.8 & 52--77 & 0.35 (9)\\
+Li-S (projected) & 48.0 & 37--60 & 0.51 (3) & 222.7 & 171--277 & 0.41 (5) & 199.2 & 153--250 & 0.41 (5)\\
+Solid-state Li-metal (projected) & 56.7 & 44--71 & 0.56 (2) & 263.2 & 202--326 & 0.47 (3) & 237.0 & 180--296 & 0.47 (3)\\
+Solar + Si-anode (day) & n/a & n/a & n/a & 268.6 & 194--408 & 0.57 (2) & 214.4 & 161--296 & 0.51 (2)\\
+PEMFC + battery hybrid & 20.0 & 4--35 & 0.29 (8) & 375.8 & 278--477 & \textbf{0.65 (1)} & 347.3 & 255--446 & \textbf{0.67 (1)}\\
+\bottomrule
+\end{tabular}

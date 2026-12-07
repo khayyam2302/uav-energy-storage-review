@@ -1,0 +1,21 @@
+{
+ "db_identified": 210,
+ "db_q": {
+  "Q1": 58,
+  "Q2": 52,
+  "Q3": 100
+ },
+ "db_duplicates": 1,
+ "db_screened": 209,
+ "db_excluded_ta": 146,
+ "db_assessed": 63,
+ "db_excluded_elig": 1,
+ "db_included": 62,
+ "ot_identified": 79,
+ "ot_methods": 5,
+ "ot_industry": 2,
+ "ot_literature": 72,
+ "ot_excluded_unverified": 10,
+ "ot_included": 69,
+ "total_included": 131
+}

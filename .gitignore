@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.spl
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Manuscript files (not public)
+paper/main.tex
+paper/main.pdf
+paper/references.bib
+paper/wordcount.tex
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

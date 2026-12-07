@@ -1,0 +1,11 @@
+\begin{tabularx}{\textwidth}{@{}P{2.2cm}P{3.3cm}P{2.6cm}LP{1.9cm}@{}}
+\toprule
+Check & Published data & Published value & Model or derived value & Outcome\\
+\midrule
+V1 Power law, Eq.~\eqref{eq:power} & DJI Matrice 100, 188 flights at 3.68--4.18\,kg \cite{Rodrigues2021,Rodrigues2022} & $\bar P = b_1 m^{1.5}/\sqrt\rho + b_0$, $R^2 = 0.85$, energy error 2.1\% & Same form as Eq.~\eqref{eq:power}; implied rotor-system efficiency 0.54 (0.51--0.57) & Form supported\\
+V1 Case A power & Efficiency above applied to a 2\,kg quadcopter with 9 to 11\,in rotors & -- & 223--269\,W (244\,W at 10\,in), against $P_{\mathrm{ref}} = 240$\,W & Assumption inside range\\
+V2 Hydrogen chain, Eq.~\eqref{eq:pemfc} & Ion Tiger (US Naval Research Laboratory), 15.9\,kg, 0.50\,kg H$_2$, 300\,W mean \cite{SwiderLyons2013} & 26\,h flight & 24.2\,h at $\eta_{\mathrm{fc}} = 0.45$ (-7\%); 26.9\,h at the reported 0.50 (+3\%) & Chain reproduced\\
+V2 Tank index & Same aircraft & 0.11 (4.1\,kg vessel, 345\,bar) & Model uses 0.03--0.05 for smaller cylinders & Model conservative\\
+V3 Fixed-wing power & AtlantikSolar AS-2, 6.93\,kg, $S = 1.70$\,m$^2$ \cite{Oettershagen2017} & 39.7--41.8\,W in level flight & Scaled to Case B by Eq.~\eqref{eq:cruise}: 35\,W; Case B uses 100\,W (2.8$\times$) & Case B power conservative\\
+\bottomrule
+\end{tabularx}

@@ -1,0 +1,31 @@
+\begin{tabularx}{\textwidth}{@{}P{3.5cm}P{2.4cm}P{0.9cm}L@{}}
+\toprule
+Input & Value & Type & Basis and uncertainty treatment\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Aircraft and mission}}\\
+MTOM, $m_{\mathrm{af}}$, $m_{\mathrm{pl}}$, $m_{e,\max}$ & Table~\ref{tab:cases} & A & Representative of each class; $m_{\mathrm{af}}$ normal with 5\% SD in the Monte Carlo\\
+$P_{\mathrm{ref}}$, Case A & 240 W & A, V & Checked against DJI Matrice 100 flight data (Section~\ref{sec:validation}); normal, 10\% SD\\
+$P_{\mathrm{ref}}$, Cases B and C & 115 and 240 W & A, V & Case B compared with AtlantikSolar (Section~\ref{sec:validation}); normal, 10\% SD\\
+$P_{\mathrm{aux}}$ & 15--25 W & A & Avionics and payload electronics\\
+Hover phase, Case C & 180 s at 950 W & A & Take-off and landing transitions together\\
+Power exponent & 1.5 & L, V & Momentum theory and constant-$C_L$ cruise \cite{Leishman2006,Anderson1999}; flight data \cite{Rodrigues2022}\\
+\multicolumn{4}{@{}l}{\textit{System}}\\
+$\eta_{\mathrm{dist}}$ & 0.97 & A & Wiring, protection and BMS losses\\
+Reserve $r$ & 0.20 & A & Share of usable energy kept for landing; 0.10--0.30 in the sensitivity test\\
+\multicolumn{4}{@{}l}{\textit{Batteries}}\\
+$e_{\mathrm{cell}}$, $e_{\mathrm{pack}}$ & Table~\ref{tab:chem} & L, R & Cited sources; High-Ni and Na-ion are representative values\\
+$e_{\mathrm{inst}}$ & Table~\ref{tab:chem} & A & Pack value less mounting, wiring and thermal hardware; normal, 8\% SD (15\% for projected packs)\\
+\multicolumn{4}{@{}l}{\textit{PEMFC hybrid}}\\
+$\eta_{\mathrm{fc}}$ & 0.45 & L, V & \cite{Pan2019,GonzalezEspasandin2014}; checked with Ion Tiger \cite{SwiderLyons2013}; uniform 0.40--0.50\\
+Stack + BoP specific power & 500 W/kg & A & Informed by \cite{Pan2019}; uniform 400--600 W/kg\\
+Stack rating $P_{\mathrm{fc}}$ & 1.1\,$P(m_{\mathrm{TO}})$ & A & Margin over cruise bus power\\
+$w_{\mathrm{H_2}}$ & 0.04 & A, V & Small Type IV cylinder with valve and regulator; uniform 0.03--0.05\\
+Buffer battery & 150 Wh/kg, DoD 0.8 & A & At least 0.10 kg; 90 s of peak power (Cases A, B)\\
+$m_{\mathrm{fix}}$ & 0.10 kg & A & Regulator, valves, controller\\
+LHV$_{\mathrm{H_2}}$ & 33.33 kWh/kg & C & Physical constant\\
+\multicolumn{4}{@{}l}{\textit{Solar assist}}\\
+$\eta_{\mathrm{pv}}$, $\eta_{\mathrm{mppt}}$ & 0.18, 0.95 & A, L & Operating values; AtlantikSolar modules 23.7\% at STC, MPPT 0.95 \cite{Oettershagen2017}\\
+Module areal mass & 0.59 kg/m$^2$ & L & Measured on AtlantikSolar \cite{Oettershagen2017}\\
+Fill factor $f$, irradiance $G$ & 0.65, 500 W/m$^2$ & A & $G$ uniform 300--700 W/m$^2$\\
+\bottomrule
+\end{tabularx}

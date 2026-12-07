@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "UAV energy-system model: code and data for a structured critical review of energy storage for small UAVs"
+type: software
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+authors:
+  - family-names: Khan
+    given-names: Muhammad Asghar
+    orcid: "https://orcid.org/0000-0002-1351-898X"
+    affiliation: "Center for Electric Mobility and Autonomous Systems (CEMAS), Prince Mohammad Bin Fahd University"
+    email: "mkhan4@pmu.edu.sa"
+# doi: 10.5281/zenodo.XXXXXXX   # TODO: add after the Zenodo upload
+keywords:
+  - unmanned aerial vehicles
+  - batteries
+  - fuel cells
+  - endurance model
+  - life-cycle assessment
+  - TOPSIS
