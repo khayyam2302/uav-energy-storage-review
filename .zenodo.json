@@ -2,7 +2,7 @@
   "title": "UAV energy-system model: code and data for a structured critical review of energy storage for small UAVs",
   "upload_type": "software",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "mit",
   "creators": [
     {"name": "Khan, Muhammad Asghar", "affiliation": "Center for Electric Mobility and Autonomous Systems (CEMAS), Prince Mohammad Bin Fahd University", "orcid": "0000-0002-1351-898X"}
   ],
