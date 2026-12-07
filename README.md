@@ -1,5 +1,7 @@
 # Energy storage for small UAVs: model and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24924191.svg)](https://doi.org/10.5281/zenodo.24924191)
+
 This repository holds the code and data behind the review *Energy storage and
 power systems for small unmanned aerial vehicles: a structured critical review
 with an installed-level assessment framework, open endurance model and
@@ -74,8 +76,8 @@ The screening was done by one reviewer. To add an independent check:
 
 ## Archiving
 
-`CITATION.cff` and `.zenodo.json` hold the citation metadata. After the GitHub
-release is archived on Zenodo, add the DOI to `CITATION.cff` and to this README.
+Release v1.0.1 is archived on Zenodo: https://doi.org/10.5281/zenodo.24924191.
+`CITATION.cff` and `.zenodo.json` hold the citation metadata.
 
 ## Licence
 
